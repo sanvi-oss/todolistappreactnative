@@ -1,4 +1,6 @@
 {
+  "name": "TODOproject",
+  "displayName": "Todo App",
   "expo": {
     "name": "Todo App",
     "slug": "todo-app",

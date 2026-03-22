@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base background matching splash screen dark navy -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#0F172A" />
+        </shape>
+    </item>
+    <!-- Subtle top-right glow blob -->
+    <item android:gravity="top|right">
+        <shape android:shape="oval">
+            <solid android:color="#4F46E514"/>
+            <size android:width="260dp" android:height="260dp"/>
+        </shape>
+    </item>
+</layer-list>
